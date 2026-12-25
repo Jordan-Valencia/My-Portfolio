@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+.x-demo {
+  font-family: 'Archivo', Arial, Helvetica, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.x-demo .x-display {
+  font-family: 'Space Grotesk', 'Archivo', sans-serif;
+}
+
+.x-demo .x-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.x-demo .x-glow {
+  background: radial-gradient(ellipse 60% 50% at 50% 0%, rgba(34, 197, 94, 0.18), transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .x-demo *,
+  .x-demo *::before,
+  .x-demo *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

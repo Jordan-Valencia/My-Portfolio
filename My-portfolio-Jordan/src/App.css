@@ -1,7 +1,5 @@
-/* Estilos adicionales específicos para la aplicación */
-html {
-  scroll-behavior: smooth;
-}
+/* Estilos adicionales específicos para la aplicación
+   (scroll-behavior y prefers-reduced-motion se definen en app/globals.css) */
 
 /* Estilos para scrollbar personalizada */
 ::-webkit-scrollbar {
